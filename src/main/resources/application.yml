@@ -5,7 +5,7 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/portfolio_db?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=Asia/Kolkata
     username: root
-    password: root1234
+    password: Mayur@565656
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:

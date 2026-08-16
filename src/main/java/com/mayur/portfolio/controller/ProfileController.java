@@ -15,14 +15,20 @@ public class ProfileController {
 
     private final ProfileServiceImpl profileService;
 
-    @GetMapping("/profile")
+    @GetMapping
     private ResponseEntity<ProfileResponse> getProfile() {
+
         return ResponseEntity.ok(profileService.getProfile());
     }
 
     @PostMapping("/create")
     private ResponseEntity<ProfileResponse> createProfile(@Valid @RequestBody ProfileRequest profileRequest){
         return ResponseEntity.ok(profileService.createProfile(profileRequest));
+    }
+
+    @PutMapping("/update")
+    private ResponseEntity<ProfileResponse> updateProfile(@Valid @RequestBody ProfileRequest profileRequest){
+        return  ResponseEntity.ok(profileService.updateProfile(profileRequest));
     }
 
 }
